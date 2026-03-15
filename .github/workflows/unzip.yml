@@ -1,4 +1,4 @@
-name:Auto Extract ZIP
+name: Auto Extract ZIP
 
 on: [push]
 
